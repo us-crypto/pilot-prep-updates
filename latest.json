@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "versionCode": 1000002,
+  "version": "1.0.5",
+  "versionCode": 1000005,
   "apk": "pilot-prep.apk",
-  "size": 42659288,
-  "sha256": "ccabf4ecef006290f9134c1330b094ffeb9cb1eabc4915fc71a07f1bc899caca",
+  "size": 26271168,
+  "sha256": "041a44b2dcae78165ea80f5fd3c06e6388ebbe49d6bcbbe34effddd06c945111",
   "notes": "Improvements and bug fixes",
-  "published": "2026-11-23T17:27:56.630Z"
+  "published": "2026-12-18T00:50:52.084Z"
 }
