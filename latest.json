@@ -5,5 +5,12 @@
   "size": 26271168,
   "sha256": "041a44b2dcae78165ea80f5fd3c06e6388ebbe49d6bcbbe34effddd06c945111",
   "notes": "Improvements and bug fixes",
-  "published": "2026-12-18T00:50:52.084Z"
+  "published": "2026-12-18T00:50:52.084Z",
+  "stores": {
+    "play": {
+      "version": "1.0.5",
+      "versionCode": 1000005,
+      "minVersionCode": null
+    }
+  }
 }
